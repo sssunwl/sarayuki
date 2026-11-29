@@ -1,18 +1,18 @@
 {
-  "generated": "2026-11-28T20:18:31+09:00",
+  "generated": "2026-11-29T20:26:58+09:00",
   "checked": [
-    "shiga",
-    "madarao",
-    "karuizawa",
-    "akakura",
-    "niseko",
-    "rusutsu"
+    "arai",
+    "gala",
+    "naeba",
+    "kagura",
+    "kiroro",
+    "teine"
   ],
   "last_checked": {
     "niseko": "2026-11-28T20:18:31+09:00",
     "rusutsu": "2026-11-28T20:18:31+09:00",
-    "kiroro": "2026-11-26T20:51:21+09:00",
-    "teine": "2026-11-26T20:51:21+09:00",
+    "kiroro": "2026-11-29T20:26:58+09:00",
+    "teine": "2026-11-29T20:26:58+09:00",
     "furano": "2026-11-27T20:43:26+09:00",
     "tomamu": "2026-11-27T20:43:26+09:00",
     "appi": "2026-11-26T20:51:21+09:00",
@@ -27,10 +27,10 @@
     "madarao": "2026-11-28T20:18:31+09:00",
     "karuizawa": "2026-11-28T20:18:31+09:00",
     "akakura": "2026-11-28T20:18:31+09:00",
-    "arai": "2026-11-25T21:03:50+09:00",
-    "gala": "2026-11-25T21:03:50+09:00",
-    "naeba": "2026-11-25T21:03:50+09:00",
-    "kagura": "2026-11-25T21:03:50+09:00"
+    "arai": "2026-11-29T20:26:58+09:00",
+    "gala": "2026-11-29T20:26:58+09:00",
+    "naeba": "2026-11-29T20:26:58+09:00",
+    "kagura": "2026-11-29T20:26:58+09:00"
   },
   "results": [
     {
@@ -197,25 +197,25 @@
             12,
             1,
             2,
-            3,
-            4,
-            5
+            3
           ],
           "severity": "red",
-          "note": "2026-2027 雪季預計營業期間為 2026 年 11 月 28 日至 2027 年 5 月 5 日。",
+          "note": "根據官方新聞，2026-27雪季預計於11月28日開始營業，並於3月31日結束。",
           "sources": [
-            "https://kiroro-resort.tastetrip.cc/",
-            "https://hokkai-matsuri.jp/510.html",
-            "https://jp-travel.williamlion.tw/jp/japan/kiroro-snow-world-guide-2026-ja/",
-            "https://hapisnow.jp/snowresort/kiroro-snowworld/?info=theme",
-            "https://rusutsu-snowboard.com/blog/kiroro-powder-snow/",
-            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYl_i9yL1M844tSuiKPsagcsx_oiATLqZU67E2nZgV228GEB30pc3PvMg8-j3G2_WpvtX7W_iUZCayp1bZAiPugyNPx5CrU-5vaqHH4lzmB4SuYaazjCDNOHxMk6phR3NtjaU3-hT6N9M=",
-            "https://yukiroro.com/ja/access",
-            "https://www.kiroro.co.jp/wp-content/uploads/2021/11/bus_1101.pdf",
-            "https://www.kiroro.co.jp/ja/about_us/",
-            "https://www.jalan.net/kankou/spt_guide000000161480/map/",
-            "https://www.visit-hokkaido.jp/spot/detail_10349.html"
+            "https://www.kiroro.co.jp/wp-content/themes/kiroro_new_v2/doc/skiguide-2026-27-ja.pdf",
+            "https://www.kiroro.co.jp/ja/news/%E3%82%AD%E3%83%AD%E3%83%AD%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%8911%E6%9C%8828%E6%97%A5%EF%BC%88%E5%9C%9F%EF%BC%89%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E6%B1%BA%E5%AE%9A/"
           ]
+        },
+        {
+          "field": "peak",
+          "current": [
+            1,
+            2
+          ],
+          "suggested": null,
+          "severity": "unverified",
+          "note": "官方資料未明確指出雪況最佳月份。",
+          "sources": []
         }
       ]
     },
@@ -245,23 +245,33 @@
             5
           ],
           "severity": "red",
-          "note": "根據官方資訊，2026-2027 雪季預計從 11 月 22 日開始，並持續到 5 月 5 日，其中 4 月 6 日之後僅在週末和國定假日開放。",
+          "note": "2026-2027雪季預計營業期間為11月22日至5月5日，其中4月6日後僅週末及假日營業。",
           "sources": [
-            "https://japan-skiguide.com/guide/htm/r0065ens.htm",
-            "https://surfsnow.jp/guide/htm/r0065s.htm",
-            "https://www.japan-guide.com/e/e5318.html",
-            "https://www.skiing-hokkaido.com/resorts/sapporo-teine/",
-            "https://sapporo-teine.com/snow/news/31796",
             "https://www.skiing-hokkaido.com/ja/resorts/sapporo-teine/",
-            "https://where-to-ski.com/ski-resorts/japan/sapporo-teine/ski-season/",
-            "https://www.tabirai.net/sightseeing/hokkaido/info/useful/gelande-sapporo-teine.aspx",
-            "https://onedayawaytravel.com/how-to-get-to-sapporo-teine-ski-resort/",
-            "https://sapporo-teine.com/snow/lang/en/access/",
-            "https://sapporo-teine.com/snow/lang/en/",
-            "https://www.japan.travel/en/spot/1915/",
-            "https://sapporo-teine.com/snow/",
-            "https://sapporo-teine.com/snow/access/other",
-            "https://surfsnow.jp/guide/htm/r0065m.htm"
+            "https://www.gutabi.jp/event/detail/1494",
+            "https://sapporo-teine.com/snow/news/31796",
+            "https://surfsnow.jp/article/ski-snowboard/detail/sapporo001/",
+            "https://sapporo-teine.com/snow/access",
+            "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%86%E3%82%A4%E3%83%8D",
+            "https://h-sakudo.jp/facility/028/",
+            "https://page.line.me/010gezms"
+          ]
+        },
+        {
+          "field": "access",
+          "current": "札幌市區開車或巴士約 40–60 分",
+          "suggested": "JR札幌站搭JR至手稻站轉巴士約25分",
+          "severity": "yellow",
+          "note": "從JR札幌站搭乘快速列車至JR手稻站約9分鐘，再從JR手稻站轉乘JR北海道巴士至雪場約16分鐘。",
+          "sources": [
+            "https://www.skiing-hokkaido.com/ja/resorts/sapporo-teine/",
+            "https://www.gutabi.jp/event/detail/1494",
+            "https://sapporo-teine.com/snow/news/31796",
+            "https://surfsnow.jp/article/ski-snowboard/detail/sapporo001/",
+            "https://sapporo-teine.com/snow/access",
+            "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%86%E3%82%A4%E3%83%8D",
+            "https://h-sakudo.jp/facility/028/",
+            "https://page.line.me/010gezms"
           ]
         }
       ]
@@ -1164,14 +1174,19 @@
             5
           ],
           "severity": "yellow",
-          "note": "2026-2027雪季預計營業至2027年5月中旬。",
+          "note": "2026-2027雪季預計從12月12日開始，春季雪期至2027年5月9日結束。",
           "sources": [
-            "https://www.lottehotel.com/arai-resort/ko",
-            "https://www.travel.co.jp/senmon/jpn_ski/gi0075_e1w1/%E3%83%AD%E3%83%83%E3%83%86%E3%82%A2%E3%83%A9%E3%82%A4%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88/",
-            "https://iko-yo.net/facilities/90549/map",
-            "https://www.nta.co.jp/dp-yado/hotels/4442-302/detail",
-            "https://air.mwt.co.jp/tp/hotels/20128/detail",
-            "https://discover-niigata.com/things-to-do/15500/"
+            "https://myokoskiresort.com/lotte-arai-ski-resort/",
+            "https://japowguides.com/news/arai-open-2627-en",
+            "https://www.lottehotel.com/arai-resort/ja/snow-season",
+            "https://www.lottehotel.com/arai-resort/ja/snow/ski-lift/economy-class",
+            "https://www.lottehotel.com/arai-resort/en/offers/packages/260101/26-27_winter_lift_ticket_packages",
+            "https://www.lottehotel.com/arai-resort/en/facilities/shuttle-bus-service",
+            "https://www.lottehotel.com/arai-resort/ja/facilities/shuttle-bus-service",
+            "https://www.yukoyuko.net/8905/access",
+            "https://shinkansen-ticket.com/pages/lotte-arai-resort",
+            "https://www.snowmonkeyresorts.com/access/joetsumyoko-station/",
+            "https://www.lottehotel.com/arai-resort/en"
           ]
         },
         {
@@ -1179,26 +1194,40 @@
           "current": "上越妙高站巴士約 40 分",
           "suggested": "上越妙高站巴士約 30 分",
           "severity": "yellow",
-          "note": "從上越妙高站搭乘免費接駁巴士約需25-30分鐘。",
+          "note": "官方接駁巴士時刻表顯示從上越妙高站到雪場約需30分鐘。",
           "sources": [
-            "https://www.lottehotel.com/arai-resort/ko",
-            "https://www.travel.co.jp/senmon/jpn_ski/gi0075_e1w1/%E3%83%AD%E3%83%83%E3%83%86%E3%82%A2%E3%83%A9%E3%82%A4%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88/",
-            "https://iko-yo.net/facilities/90549/map",
-            "https://www.nta.co.jp/dp-yado/hotels/4442-302/detail",
-            "https://air.mwt.co.jp/tp/hotels/20128/detail",
-            "https://discover-niigata.com/things-to-do/15500/"
+            "https://myokoskiresort.com/lotte-arai-ski-resort/",
+            "https://japowguides.com/news/arai-open-2627-en",
+            "https://www.lottehotel.com/arai-resort/ja/snow-season",
+            "https://www.lottehotel.com/arai-resort/ja/snow/ski-lift/economy-class",
+            "https://www.lottehotel.com/arai-resort/en/offers/packages/260101/26-27_winter_lift_ticket_packages",
+            "https://www.lottehotel.com/arai-resort/en/facilities/shuttle-bus-service",
+            "https://www.lottehotel.com/arai-resort/ja/facilities/shuttle-bus-service",
+            "https://www.yukoyuko.net/8905/access",
+            "https://shinkansen-ticket.com/pages/lotte-arai-resort",
+            "https://www.snowmonkeyresorts.com/access/joetsumyoko-station/",
+            "https://www.lottehotel.com/arai-resort/en"
           ]
         }
       ]
     },
     {
       "id": "gala",
-      "status": "unverified",
+      "status": "red",
       "url_check": {
-        "code": 200,
-        "final_url": "https://gala.co.jp/"
+        "code": null,
+        "final_url": "https://gala.co.jp/",
+        "error": "<urlopen error timed out>"
       },
       "findings": [
+        {
+          "field": "url",
+          "current": "https://gala.co.jp/",
+          "suggested": null,
+          "severity": "red",
+          "note": "<urlopen error timed out>",
+          "sources": []
+        },
         {
           "field": "months",
           "current": [
@@ -1343,7 +1372,7 @@
     },
     {
       "id": "kagura",
-      "status": "yellow",
+      "status": "unverified",
       "url_check": {
         "code": 200,
         "final_url": "https://www.princehotels.co.jp/ski/kagura/"
@@ -1359,48 +1388,62 @@
             4,
             5
           ],
-          "suggested": [
-            11,
-            12,
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
+        },
+        {
+          "field": "peak",
+          "current": [
             1,
             2,
-            3,
-            4,
-            5
+            3
           ],
-          "severity": "yellow",
-          "note": "かぐら・みつまたエリア的營業期間為2026年11月28日至2027年5月16日，因此11月應包含在內。",
-          "sources": [
-            "https://www.princehotels.co.jp/ski/kagura/",
-            "https://www.seibuprince.com/ja/mtnaeba-kagura-ski-resort",
-            "https://hapisnow.jp/snowresort/kagura/?info=theme",
-            "https://surfsnow.jp/guide/htm/r0070s.htm",
-            "https://www.kagura-mitsumata.com/snow-season",
-            "https://resortbaito.net/magazine/ski_kagura-interview/",
-            "https://www.minamiechigo.co.jp/pdf/news/skibus-jikokuhyo.pdf",
-            "https://surfsnow.jp/guide/htm/r0070m.htm",
-            "https://travel.yahoo.co.jp/kanko/spot-00002639/",
-            "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%90%E3%82%89%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4"
-          ]
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
         },
         {
           "field": "access",
           "current": "越後湯澤站巴士約 40 分",
-          "suggested": "越後湯澤站巴士約 20 分 (至みつまたステーション)",
-          "severity": "yellow",
-          "note": "根據官方網站，從越後湯澤站搭乘路線巴士至みつまたステーション約需20分鐘。",
-          "sources": [
-            "https://www.princehotels.co.jp/ski/kagura/",
-            "https://www.seibuprince.com/ja/mtnaeba-kagura-ski-resort",
-            "https://hapisnow.jp/snowresort/kagura/?info=theme",
-            "https://surfsnow.jp/guide/htm/r0070s.htm",
-            "https://www.kagura-mitsumata.com/snow-season",
-            "https://resortbaito.net/magazine/ski_kagura-interview/",
-            "https://www.minamiechigo.co.jp/pdf/news/skibus-jikokuhyo.pdf",
-            "https://surfsnow.jp/guide/htm/r0070m.htm",
-            "https://travel.yahoo.co.jp/kanko/spot-00002639/",
-            "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%90%E3%82%89%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4"
-          ]
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
+        },
+        {
+          "field": "accessMin",
+          "current": 40,
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
+        },
+        {
+          "field": "name",
+          "current": "神樂 Kagura",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
+        },
+        {
+          "field": "nameJa",
+          "current": "かぐらスキー場",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
+        },
+        {
+          "field": "place",
+          "current": "新潟・湯沢町",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
         }
       ]
     }
