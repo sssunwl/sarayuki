@@ -1,24 +1,24 @@
 {
-  "generated": "2026-11-29T20:26:58+09:00",
+  "generated": "2026-11-30T21:53:41+09:00",
   "checked": [
-    "arai",
-    "gala",
-    "naeba",
-    "kagura",
-    "kiroro",
-    "teine"
+    "appi",
+    "zao",
+    "hakkoda",
+    "happo",
+    "furano",
+    "tomamu"
   ],
   "last_checked": {
     "niseko": "2026-11-28T20:18:31+09:00",
     "rusutsu": "2026-11-28T20:18:31+09:00",
     "kiroro": "2026-11-29T20:26:58+09:00",
     "teine": "2026-11-29T20:26:58+09:00",
-    "furano": "2026-11-27T20:43:26+09:00",
-    "tomamu": "2026-11-27T20:43:26+09:00",
-    "appi": "2026-11-26T20:51:21+09:00",
-    "zao": "2026-11-26T20:51:21+09:00",
-    "hakkoda": "2026-11-26T20:51:21+09:00",
-    "happo": "2026-11-26T20:51:21+09:00",
+    "furano": "2026-11-30T21:53:41+09:00",
+    "tomamu": "2026-11-30T21:53:41+09:00",
+    "appi": "2026-11-30T21:53:41+09:00",
+    "zao": "2026-11-30T21:53:41+09:00",
+    "hakkoda": "2026-11-30T21:53:41+09:00",
+    "happo": "2026-11-30T21:53:41+09:00",
     "hakuba47": "2026-11-27T20:43:26+09:00",
     "tsugaike": "2026-11-27T20:43:26+09:00",
     "cortina": "2026-11-27T20:43:26+09:00",
@@ -305,21 +305,34 @@
           "severity": "red",
           "note": "富良野スキー場2026-2027雪季預計從2026年11月28日開放至2027年5月5日。",
           "sources": [
-            "https://www.princehotels.co.jp/ski/furano/2026.2027_sk_iresorts_infor/",
-            "https://www.princehotels.co.jp/ski/furano/winter/?id=314",
+            "https://selfguidejapan.com/blog/furano-ski-resort",
             "https://www.skiing-hokkaido.com/resorts/furano-ski-resort-4/",
+            "https://www.princehotels.co.jp/ski/furano/2026.2027_sk_iresorts_infor/",
             "https://www.skiing-hokkaido.com/ja/resorts/furano-ski-resort/",
             "https://japanskiexperience.com/blog/furano-ski-resort-opening-dates/",
-            "https://www.furanotourism.com/areaguide2026/pdf/15.pdf",
-            "https://www.hokkaido-airports.com/ja/asahikawa/access/bus/",
-            "https://www.rome2rio.com/s/Asahikawa-Airport-AKJ/Furano-Ski-Resort"
+            "https://rhythmjapan.com/our-stories/japan-ski-resort-opening-dates-26",
+            "https://www.klook.com/blog/furano-ski-resort/",
+            "https://xn--nckxa6ri84l.com/ski/furano/",
+            "https://biei-info.jp/furano-ski-resort-2026-2027/",
+            "https://www.jalan.net/yad385336/blog/entry0006777119.html",
+            "https://www.rome2rio.com/s/Asahikawa-Airport-AKJ/Furano-Ski-Resort",
+            "https://www.snowfurano.com/access-map/",
+            "https://japan-skiguide.com/guide/htm/r0118ens.htm",
+            "https://www.rome2rio.com/Bus/Furano-Ski-Resort/Asahikawa-Airport-AKJ",
+            "https://www.visit-hokkaido.jp/spot/detail_10148.html",
+            "https://www.princehotels.co.jp/ski/furano/winter/access/",
+            "https://www.seibuprince.com/ja/furano-ski-resort",
+            "https://hapisnow.jp/snowresort/furano/",
+            "https://www.furanotourism.com/jp/bigkey/ski/",
+            "https://www.princehotels.co.jp/ski/furano/",
+            "https://www.seibuprince.com/furano-ski-resort"
           ]
         }
       ]
     },
     {
       "id": "tomamu",
-      "status": "unverified",
+      "status": "yellow",
       "url_check": {
         "code": 200,
         "final_url": "https://www.snowtomamu.jp/winter/"
@@ -333,61 +346,40 @@
             2,
             3
           ],
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 文字不是指定的 JSON 格式：Unterminated string starting at: line 1 column 617 (char 616)",
-          "sources": []
-        },
-        {
-          "field": "peak",
-          "current": [
+          "suggested": [
+            12,
             1,
-            2
+            2,
+            3,
+            4
           ],
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 文字不是指定的 JSON 格式：Unterminated string starting at: line 1 column 617 (char 616)",
-          "sources": []
-        },
-        {
-          "field": "access",
-          "current": "新千歲機場搭 JR 到 Tomamu 站約 1.5 小時",
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 文字不是指定的 JSON 格式：Unterminated string starting at: line 1 column 617 (char 616)",
-          "sources": []
-        },
-        {
-          "field": "accessMin",
-          "current": 90,
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 文字不是指定的 JSON 格式：Unterminated string starting at: line 1 column 617 (char 616)",
-          "sources": []
-        },
-        {
-          "field": "name",
-          "current": "星野 Tomamu",
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 文字不是指定的 JSON 格式：Unterminated string starting at: line 1 column 617 (char 616)",
-          "sources": []
-        },
-        {
-          "field": "nameJa",
-          "current": "星野リゾート トマム",
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 文字不是指定的 JSON 格式：Unterminated string starting at: line 1 column 617 (char 616)",
-          "sources": []
-        },
-        {
-          "field": "place",
-          "current": "北海道・占冠村",
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 文字不是指定的 JSON 格式：Unterminated string starting at: line 1 column 617 (char 616)",
-          "sources": []
+          "severity": "yellow",
+          "note": "2026-2027 雪季預計從12月1日持續到4月5日，因此包含4月。",
+          "sources": [
+            "https://hapisnow.jp/snowresort/hoshino-resort-tomamu/?info=theme",
+            "https://senconcierge.com/en/tomamu-ski-guide/",
+            "https://www.deeppowdertours.com/hokkaido-resort-opening-dates/",
+            "https://www.snowjapan.com/ski-areas-in-japan/hokkaido/shimukappu-village/hoshino-resorts-tomamu",
+            "https://watabi.org/en/articles/tomamu-ski-guide",
+            "https://www.hskiclub.com/magazine/when-do-hokkaido-ski-resorts-open-for-winter-2026-2027/",
+            "https://snow-making.com/tomamu-muhyo-terrace-2026-2027/",
+            "https://prtimes.jp/main/html/rd/p/000002157.000033064.html",
+            "https://hoshinoresorts.com/jp/cards/7qi2aobsry/",
+            "https://hoshinoresorts.com/ja/hotels/tomamuthetower/access/",
+            "https://hoshinoresorts.com/en/hotels/tomamuthetower/access/",
+            "https://www.snowtomamu.jp/winter/access/",
+            "https://www.snowtomamu.jp/summer/",
+            "https://www.snowtomamu.jp/winter/",
+            "https://www.snowtomamu.jp/winter/en/",
+            "https://hoshinoresorts.com/ja/hotels/risonaretomamu/",
+            "https://www.snowtomamu.jp/winter/en/access/",
+            "https://hoshinoresorts.com/en/hotels/risonaretomamu/",
+            "https://www.snowtomamu.jp/summer/ko/",
+            "https://www.youtube.com/shorts/4e45wiD75-g",
+            "https://hoshinoresorts.com/ja/hotels/tomamuthetower/",
+            "https://hoshinoresorts.com/ja/hotels/tomamuthetower/roomsearch/",
+            "https://travel.rakuten.co.jp/HOTEL/153196/THEME/11/"
+          ]
         }
       ]
     },
@@ -419,9 +411,46 @@
           "severity": "yellow",
           "note": "2026-2027雪季預計於12月5日開放，並持續至隔年5月5日或5月6日。",
           "sources": [
+            "https://sswboardhouse.com/japan-appi-kogen-ski-resort-guide-en/",
+            "https://www.caranva.app/en/esqui/appi-kogen/guias/horarios-temporada",
+            "https://senconcierge.com/en/appi-ski-guide/",
+            "https://snow.japanvoyage.jp/guides/when-does-japan-ski-season-start-2026-2027-guide",
+            "https://surfsnow.jp/guide/htm/r0226m.htm",
             "https://xn--nckxa6ri84l.com/ski/appi/",
+            "https://ampmedia.jp/2026/11/27/appi-ski-2611/",
+            "https://japowguides.com/news/appi-kogen-open-2627-en",
+            "https://prtimes.jp/main/html/rd/p/000000026.000092870.html",
+            "https://surfsnow.jp/news/7610",
+            "https://www.appi.co.jp/snow-mountain-resort/ticket/seasonpass.php",
+            "https://japan-skiguide.com/guide/htm/r0226ens.htm",
+            "https://www.iwate-ski.gr.jp/01_appi/index.html",
+            "https://love-spo.com/article/%E5%AE%89%E6%AF%94%E9%AB%98%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4-2026-27%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%E3%80%8112%E6%9C%885%E6%97%A5%EF%BC%88%E5%9C%9F%EF%BC%89%E3%82%AA%E3%83%BC%E3%83%97/",
+            "https://www.mattguy.net/blog/when-is-the-best-time-to-ski-japan",
+            "https://www.japan-guide.com/e/e5095.html",
+            "https://mountainwatch.travel/japan/appi-kogen/getting-here/",
+            "https://japanspecialists.com/getting-here/appi-kogen",
+            "https://www.appi.co.jp/access-winter/",
+            "https://www.iwate-kenpokubus.co.jp/wp/wp-content/uploads/%E5%AE%89%E6%AF%94%E9%AB%98%E5%8E%9F%E6%96%B9%E9%9D%A2%E6%99%82%E5%88%BB%E8%A1%A82026%E5%B9%B4%E5%BA%A6_v3_EN-2.pdf",
+            "https://www.iwate-kenpokubus.co.jp/archives/33871/",
+            "https://www.iwate-kenpokubus.co.jp/wp/wp-content/uploads/%E5%AE%89%E6%AF%94%E9%AB%98%E5%8E%9F%E6%96%B9%E9%9D%A2%E6%99%82%E5%88%BB%E8%A1%A82026%E5%B9%B4%E5%BA%A6_v3_JP-1.pdf",
+            "https://www.deeppowdertours.com/resorts/appi/",
+            "https://skiiwate.com/en/resorts/appi-kogen/",
+            "https://www.japan.travel/en/spot/496/",
+            "https://www.mountainwatch.com/japan/appi-kogen/1000/",
+            "https://www.snowjapan.com/ski-areas-in-japan/iwate-prefecture/hachimantai-city/appi",
+            "https://www.snowsure.ai/resorts/appi-kogen/guide",
+            "https://www.appi.co.jp/en/",
+            "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%AF%94%E9%AB%98%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4",
+            "https://iwatetabi.jp/spots/6651/",
+            "https://www.jalan.net/kankou/spt_03523ca3470058169/",
+            "https://www.mapion.co.jp/phonebook/M04013/03214/ILSP0000123340_ipclm/",
+            "https://www.iwate-kenpokubus.co.jp/archives/13117/",
+            "https://surfsnow.jp/guide/htm/r0226we.htm",
             "https://surfsnow.jp/guide/htm/r0226s.htm",
-            "https://www.iwate-ski.gr.jp/01_appi/index.html"
+            "https://weathernews.jp/ski/spot/33301/",
+            "https://jp-travel.williamlion.tw/japan/appi-kogen-ski-resort-guide/",
+            "https://tw.wamazing.com/snow/articles/2",
+            "https://www.tohokukanko.jp/en/attractions/detail_1148.html"
           ]
         }
       ]
@@ -453,7 +482,6 @@
             3
           ],
           "suggested": [
-            11,
             12,
             1,
             2,
@@ -462,13 +490,29 @@
             5
           ],
           "severity": "red",
-          "note": "2026-2027雪季預計於11月28日部分區域預開放，並最晚營業至5月5日。",
+          "note": "2026-2027 雪季預計從 12 月 12 日開放至 5 月 5 日。",
           "sources": [
+            "https://www.ski-gelende.com/gelende/tohoku/zao/",
             "https://yamagatagoto.com/zao-onsen-ski/3768/",
-            "https://snow.japanvoyage.jp/ja/guides/when-does-japan-ski-season-start-2026-2027-guide-ja",
-            "https://zaomountainresort.com/chrage/",
-            "https://zaomountainresort.com/ski_news/ski_news-7502/",
-            "https://www.nap-camp.com/mag/111731"
+            "https://feel-the-zao.jp/tour/tour-2432/",
+            "https://www.zao-onsen.co.jp/ski/",
+            "https://onsenzanmaiblog.com/yamagataeki-zaoonsen/",
+            "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E8%94%B5%E7%8E%8B%E6%B8%A9%E6%B3%89%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4"
+          ]
+        },
+        {
+          "field": "access",
+          "current": "山形站巴士約 40 分",
+          "suggested": "山形站巴士約 37 分",
+          "severity": "yellow",
+          "note": "從 JR 山形站搭乘路線巴士至藏王溫泉巴士總站約需 37 分鐘。",
+          "sources": [
+            "https://www.ski-gelende.com/gelende/tohoku/zao/",
+            "https://yamagatagoto.com/zao-onsen-ski/3768/",
+            "https://feel-the-zao.jp/tour/tour-2432/",
+            "https://www.zao-onsen.co.jp/ski/",
+            "https://onsenzanmaiblog.com/yamagataeki-zaoonsen/",
+            "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E8%94%B5%E7%8E%8B%E6%B8%A9%E6%B3%89%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4"
           ]
         }
       ]
@@ -499,41 +543,51 @@
             5
           ],
           "severity": "yellow",
-          "note": "滑雪季節通常從12月持續到5月中旬。",
+          "note": "根據官方旅遊資訊，冬季滑雪季節為11月下旬至5月中旬，且有資料顯示5月上旬仍有營運，故將5月納入。",
           "sources": [
             "https://aomori-tourism.com/spot/detail_122.html",
-            "https://hakkoda-ropeway.jp/en/guide/",
-            "https://www.norrona.com/de/en/magazine/deep-in-japan-snow-country",
-            "https://skiasia.com/ski-resorts/hakkoda-is-the-holy-grail-of-powder-skiing-in-japan/",
-            "https://hakkoda9spa.com/sightseeing/hakkodaropeway/",
-            "https://www.snowjapan.com/ski-areas-in-japan/aomori-prefecture/aomori-city/hakkoda-ropeway",
-            "https://onsenvista.com/guides/sukayu-onsen-hakkoda-snow-corridor-when-to-visit/",
-            "https://watabi.org/en/articles/hakkoda-snow-monsters-guide",
+            "https://www.nap-camp.com/mag/spot/94507",
+            "https://www.atca.info/spot/spot-1033/",
+            "https://glostravel.com/ja/article/hakkoda-snow-monsters",
             "https://www.tohokukanko.jp/transport/detail_1001187.html",
-            "https://glostravel.com/en/article/hakkoda-snow-monsters",
-            "https://hakkoda-ropeway.jp/access/",
-            "https://jp.wamazing.com/snow/articles/450"
+            "https://hakkoda-ropeway.jp/access/"
+          ]
+        },
+        {
+          "field": "peak",
+          "current": [
+            1,
+            2,
+            3
+          ],
+          "suggested": [
+            1,
+            2
+          ],
+          "severity": "yellow",
+          "note": "官方資訊指出樹冰（冬季主要特色）的最佳觀賞期為1月至2月下旬。",
+          "sources": [
+            "https://aomori-tourism.com/spot/detail_122.html",
+            "https://www.nap-camp.com/mag/spot/94507",
+            "https://www.atca.info/spot/spot-1033/",
+            "https://glostravel.com/ja/article/hakkoda-snow-monsters",
+            "https://www.tohokukanko.jp/transport/detail_1001187.html",
+            "https://hakkoda-ropeway.jp/access/"
           ]
         },
         {
           "field": "access",
           "current": "青森站巴士約 1 小時",
-          "suggested": "青森站巴士約 80 分鐘",
+          "suggested": "青森站巴士約 1 小時 20 分",
           "severity": "yellow",
-          "note": "冬季從青森站搭乘JR巴士至八甲田纜車站約需80分鐘。",
+          "note": "根據官方網站及JR巴士資訊，冬季從青森站搭乘巴士至八甲田纜車站約需80分鐘。",
           "sources": [
             "https://aomori-tourism.com/spot/detail_122.html",
-            "https://hakkoda-ropeway.jp/en/guide/",
-            "https://www.norrona.com/de/en/magazine/deep-in-japan-snow-country",
-            "https://skiasia.com/ski-resorts/hakkoda-is-the-holy-grail-of-powder-skiing-in-japan/",
-            "https://hakkoda9spa.com/sightseeing/hakkodaropeway/",
-            "https://www.snowjapan.com/ski-areas-in-japan/aomori-prefecture/aomori-city/hakkoda-ropeway",
-            "https://onsenvista.com/guides/sukayu-onsen-hakkoda-snow-corridor-when-to-visit/",
-            "https://watabi.org/en/articles/hakkoda-snow-monsters-guide",
+            "https://www.nap-camp.com/mag/spot/94507",
+            "https://www.atca.info/spot/spot-1033/",
+            "https://glostravel.com/ja/article/hakkoda-snow-monsters",
             "https://www.tohokukanko.jp/transport/detail_1001187.html",
-            "https://glostravel.com/en/article/hakkoda-snow-monsters",
-            "https://hakkoda-ropeway.jp/access/",
-            "https://jp.wamazing.com/snow/articles/450"
+            "https://hakkoda-ropeway.jp/access/"
           ]
         }
       ]
