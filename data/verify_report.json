@@ -1,16 +1,16 @@
 {
-  "generated": "2026-11-30T21:53:41+09:00",
+  "generated": "2026-12-02T05:21:55+09:00",
   "checked": [
-    "appi",
-    "zao",
-    "hakkoda",
-    "happo",
-    "furano",
-    "tomamu"
+    "hakuba47",
+    "tsugaike",
+    "cortina",
+    "nozawa",
+    "niseko",
+    "rusutsu"
   ],
   "last_checked": {
-    "niseko": "2026-11-28T20:18:31+09:00",
-    "rusutsu": "2026-11-28T20:18:31+09:00",
+    "niseko": "2026-12-02T05:21:55+09:00",
+    "rusutsu": "2026-12-02T05:21:55+09:00",
     "kiroro": "2026-11-29T20:26:58+09:00",
     "teine": "2026-11-29T20:26:58+09:00",
     "furano": "2026-11-30T21:53:41+09:00",
@@ -19,10 +19,10 @@
     "zao": "2026-11-30T21:53:41+09:00",
     "hakkoda": "2026-11-30T21:53:41+09:00",
     "happo": "2026-11-30T21:53:41+09:00",
-    "hakuba47": "2026-11-27T20:43:26+09:00",
-    "tsugaike": "2026-11-27T20:43:26+09:00",
-    "cortina": "2026-11-27T20:43:26+09:00",
-    "nozawa": "2026-11-27T20:43:26+09:00",
+    "hakuba47": "2026-12-02T05:21:55+09:00",
+    "tsugaike": "2026-12-02T05:21:55+09:00",
+    "cortina": "2026-12-02T05:21:55+09:00",
+    "nozawa": "2026-12-02T05:21:55+09:00",
     "shiga": "2026-11-28T20:18:31+09:00",
     "madarao": "2026-11-28T20:18:31+09:00",
     "karuizawa": "2026-11-28T20:18:31+09:00",
@@ -112,12 +112,21 @@
     },
     {
       "id": "rusutsu",
-      "status": "yellow",
+      "status": "red",
       "url_check": {
-        "code": 200,
-        "final_url": "https://rusutsu.com/"
+        "code": 500,
+        "final_url": "https://rusutsu.com/",
+        "error": "HTTP 500"
       },
       "findings": [
+        {
+          "field": "url",
+          "current": "https://rusutsu.com/",
+          "suggested": null,
+          "severity": "red",
+          "note": "HTTP 500",
+          "sources": []
+        },
         {
           "field": "months",
           "current": [
@@ -126,52 +135,61 @@
             2,
             3
           ],
-          "suggested": [
-            11,
-            12,
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
+        },
+        {
+          "field": "peak",
+          "current": [
             1,
-            2,
-            3
+            2
           ],
-          "severity": "yellow",
-          "note": "ルスツリゾート2026-2027雪季預計於2026年11月28日開放，並持續至2027年3月31日。",
-          "sources": [
-            "https://www.skiing-hokkaido.com/ja/resorts/rusutsu-resort/",
-            "https://www.skiing-hokkaido.com/resorts/rusutsu-resort/",
-            "https://rusutsu-estate.com/en/niseko-rusutsu-season-calendar-2026-2027-en/",
-            "https://japanskiexperience.com/blog/japan-ski-resort-opening-dates/",
-            "https://livejapan.com/en/in-hokkaido/in-pref-hokkaido/in-niseko_rusutsu/article-a1000366/",
-            "https://surfsnow.jp/guide/htm/r0331fa.htm",
-            "https://www.jalan.net/yad346832/topics/entry0006768648.html",
-            "https://xn--nckxa6ri84l.com/ski/rusutsu/",
-            "https://snowway.app/resorts/rusutsu/best-time-to-ski",
-            "https://www.tripbase.com/destinations/rusutsu-japan/when-to-visit/",
-            "https://www.onthesnow.com/hokkaido/rusutsu/ski-resort",
-            "https://www.rome2rio.com/Bus/Rusutsu-Resort/New-Chitose-Airport-CTS",
-            "https://citytrailedit.jp/en/guide/rusutsu/",
-            "https://www.samuraisnow.com/rusutsu-transfers/chitose-airport-rusutsu-bus",
-            "https://bigruns.com/basu_group/%E5%86%AC%E5%AD%A3%E9%81%8B%E8%A1%8C-%E3%83%93%E3%83%83%E3%82%B0%E3%83%A9%E3%83%B3%E3%82%BA%E5%8F%B7-%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF?lang=en",
-            "https://rusutsulocal.com/getting-here/",
-            "https://bigruns.com/basu_group/%E5%A4%8F%E5%AD%A3%E9%81%8B%E8%A1%8C-%E3%83%93%E3%83%83%E3%82%B0%E3%83%A9%E3%83%B3%E3%82%BA%E5%8F%B7-%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF-%E3%83%AB%E3%82%B9%E3%83%84%E3%83%AA",
-            "https://www.access-n.jp/winter2026/skibus/detail/101chitose_rusutsu_niseko.html",
-            "https://www.kosokubus.com/?dir=sp&page=_hokkaidoresortliner",
-            "https://bigruns.com/basu_group/%E5%86%AC%E5%AD%A3%E9%81%8B%E8%A1%8C-%E3%83%93%E3%83%83%E3%82%B0%E3%83%A9%E3%83%B3%E3%82%BA%E5%8F%B7-%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF",
-            "https://www.ana.co.jp/domestic/theme/promo_ski/rusutsu/pdf/bus_rusutsu_2202000015_220926.pdf",
-            "https://jp.wamazing.com/snow/articles/7",
-            "https://jp-travel.williamlion.tw/jp/japan/rusutsu-resort-four-seasons-guide-2026-skiing-summer-park-rafting-ja/",
-            "https://www.burton.com/en-us/blogs/the-burton-blog/burtons-official-guide-to-snowboarding-rusutsu",
-            "https://japan-skiguide.com/guide/htm/r0331ens.htm",
-            "https://www.japan-guide.com/e/e6715.html",
-            "https://aeo.idaeo.ai/rusutsu-com/en/",
-            "https://rusutsu.com/news-and-topics/skipackage/",
-            "https://hapisnow.jp/column/rusutsu-resort/",
-            "https://www.japan.travel/en/spot/1906/",
-            "https://harelens.com/travel/spot/%E3%83%AB%E3%82%B9%E3%83%84",
-            "https://www.rusutsu-resort.app/en/support.html",
-            "https://rusutsulodges.com/attraction/%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88/",
-            "https://surfsnow.jp/guide/htm/r0331s.htm",
-            "https://www.rusutsu-resort.app/"
-          ]
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
+        },
+        {
+          "field": "access",
+          "current": "新千歲機場巴士約 2 小時",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
+        },
+        {
+          "field": "accessMin",
+          "current": 120,
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
+        },
+        {
+          "field": "name",
+          "current": "留壽都 Rusutsu",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
+        },
+        {
+          "field": "nameJa",
+          "current": "ルスツリゾート",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
+        },
+        {
+          "field": "place",
+          "current": "北海道・留壽都村",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "sources": []
         }
       ]
     },
@@ -694,102 +712,42 @@
             5
           ],
           "severity": "red",
-          "note": "白馬五竜與Hakuba47於2026年11月21日開放，預計營運至2027年5月5日。",
+          "note": "2026-2027雪季預計從11月下旬開放至隔年5月上旬。",
           "sources": [
-            "https://www.hakubagoryu.jp/en/information/news/12047/",
-            "https://surfsnow.jp/guide/htm/r0061s.htm",
-            "https://japowguides.com/zh/news/goryu-opening-day-2627-en",
-            "https://tabidachi.travel/hakuba/ski",
+            "https://japowguides.com/news/goryu-opening-day-2627-en",
+            "https://japanskiexperience.com/blog/hakuba-ski-resort-opening-dates/",
             "https://www.hakubaland.com/ja/guides/hakuba-ski-season-dates/",
-            "https://www.snowsure.ai/resorts/hakuba-47/guide",
-            "https://prtimes.jp/main/html/rd/p/000000070.000060409.html",
-            "https://where-to-ski.com/ski-resorts/japan/hakuba-47/best-time-to-ski/",
-            "https://hakubaskiing.com/guides/hakuba-snow-report/",
-            "https://hotelwohnen.jp/en-blog/japan-snow-season-hakuba/",
-            "https://tabidachi.travel/routes/nagano-to-hakuba",
-            "https://kuri-board.jp/en-snowliner-nagano/",
-            "https://spur.jamjamliner.jp/search/type-snowliner/dest_area-chubu/dest_pref-nagano/dest_city-hakuba/dest_stop-hakuba47/",
-            "https://www.snowjapan.com/ski-areas-in-japan/nagano-prefecture/hakuba-village/hakuba47-mountain-resort",
-            "https://www.vill.hakuba.nagano.jp/spots/hakubaescal/",
-            "https://ja.wikipedia.org/wiki/Hakuba47%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%91%E3%83%BC%E3%82%AF",
-            "https://www.hakubagoryu.jp/about/company/",
-            "https://www.snowjapan.com/ski-areas-in-japan/nagano-prefecture/hakuba-village/hakuba47-mountain-resort/location",
-            "https://hakuba.com/experiences/snow-activities/hakuba-47-tree-riding-zone/",
-            "https://skijpn.com/contact/",
-            "https://www.mapion.co.jp/phonebook/M04013/20485/22030223022/",
-            "https://hakuba47.co.jp/en/contact/",
-            "https://travel.yahoo.co.jp/kanko/spot-00025342/"
-          ]
-        },
-        {
-          "field": "access",
-          "current": "長野站巴士約 60 分",
-          "suggested": "長野站巴士約 70 分",
-          "severity": "yellow",
-          "note": "根據官方巴士資訊，從長野站搭乘巴士至白馬五竜約需70分鐘，至Hakuba47約需75分鐘。",
-          "sources": [
-            "https://www.hakubagoryu.jp/en/information/news/12047/",
-            "https://surfsnow.jp/guide/htm/r0061s.htm",
-            "https://japowguides.com/zh/news/goryu-opening-day-2627-en",
-            "https://tabidachi.travel/hakuba/ski",
-            "https://www.hakubaland.com/ja/guides/hakuba-ski-season-dates/",
-            "https://www.snowsure.ai/resorts/hakuba-47/guide",
-            "https://prtimes.jp/main/html/rd/p/000000070.000060409.html",
-            "https://where-to-ski.com/ski-resorts/japan/hakuba-47/best-time-to-ski/",
-            "https://hakubaskiing.com/guides/hakuba-snow-report/",
-            "https://hotelwohnen.jp/en-blog/japan-snow-season-hakuba/",
-            "https://tabidachi.travel/routes/nagano-to-hakuba",
-            "https://kuri-board.jp/en-snowliner-nagano/",
-            "https://spur.jamjamliner.jp/search/type-snowliner/dest_area-chubu/dest_pref-nagano/dest_city-hakuba/dest_stop-hakuba47/",
-            "https://www.snowjapan.com/ski-areas-in-japan/nagano-prefecture/hakuba-village/hakuba47-mountain-resort",
-            "https://www.vill.hakuba.nagano.jp/spots/hakubaescal/",
-            "https://ja.wikipedia.org/wiki/Hakuba47%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%91%E3%83%BC%E3%82%AF",
-            "https://www.hakubagoryu.jp/about/company/",
-            "https://www.snowjapan.com/ski-areas-in-japan/nagano-prefecture/hakuba-village/hakuba47-mountain-resort/location",
-            "https://hakuba.com/experiences/snow-activities/hakuba-47-tree-riding-zone/",
-            "https://skijpn.com/contact/",
-            "https://www.mapion.co.jp/phonebook/M04013/20485/22030223022/",
-            "https://hakuba47.co.jp/en/contact/",
-            "https://travel.yahoo.co.jp/kanko/spot-00025342/"
+            "https://goryu47.com/en/",
+            "https://www.sanq-tripal.com/item/ski/gelande/goryu_47.html",
+            "https://goryu47.com/",
+            "https://goryu47.com/animation-map.html",
+            "https://sunouperson.com/resorts/hakuba-goryu-47/",
+            "https://www.orion-tour.co.jp/ski/topics/kanto/specialfeature-kanto/9894/"
           ]
         },
         {
           "field": "nameJa",
           "current": "Hakuba47・白馬五竜",
-          "suggested": "Hakuba47マウンテンリゾート・エイブル白馬五竜",
+          "suggested": "エイブル白馬五竜＆Hakuba47",
           "severity": "red",
-          "note": "Hakuba47的官方日文名稱已於2026年末從「Hakuba47ウィンタースポーツパーク」變更為「Hakuba47マウンテンリゾート」。白馬五竜的官方日文名稱為「エイブル白馬五竜」。",
+          "note": "官方網站及多數資料使用「エイブル白馬五竜＆Hakuba47」作為聯合名稱。",
           "sources": [
-            "https://www.hakubagoryu.jp/en/information/news/12047/",
-            "https://surfsnow.jp/guide/htm/r0061s.htm",
-            "https://japowguides.com/zh/news/goryu-opening-day-2627-en",
-            "https://tabidachi.travel/hakuba/ski",
+            "https://japowguides.com/news/goryu-opening-day-2627-en",
+            "https://japanskiexperience.com/blog/hakuba-ski-resort-opening-dates/",
             "https://www.hakubaland.com/ja/guides/hakuba-ski-season-dates/",
-            "https://www.snowsure.ai/resorts/hakuba-47/guide",
-            "https://prtimes.jp/main/html/rd/p/000000070.000060409.html",
-            "https://where-to-ski.com/ski-resorts/japan/hakuba-47/best-time-to-ski/",
-            "https://hakubaskiing.com/guides/hakuba-snow-report/",
-            "https://hotelwohnen.jp/en-blog/japan-snow-season-hakuba/",
-            "https://tabidachi.travel/routes/nagano-to-hakuba",
-            "https://kuri-board.jp/en-snowliner-nagano/",
-            "https://spur.jamjamliner.jp/search/type-snowliner/dest_area-chubu/dest_pref-nagano/dest_city-hakuba/dest_stop-hakuba47/",
-            "https://www.snowjapan.com/ski-areas-in-japan/nagano-prefecture/hakuba-village/hakuba47-mountain-resort",
-            "https://www.vill.hakuba.nagano.jp/spots/hakubaescal/",
-            "https://ja.wikipedia.org/wiki/Hakuba47%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%91%E3%83%BC%E3%82%AF",
-            "https://www.hakubagoryu.jp/about/company/",
-            "https://www.snowjapan.com/ski-areas-in-japan/nagano-prefecture/hakuba-village/hakuba47-mountain-resort/location",
-            "https://hakuba.com/experiences/snow-activities/hakuba-47-tree-riding-zone/",
-            "https://skijpn.com/contact/",
-            "https://www.mapion.co.jp/phonebook/M04013/20485/22030223022/",
-            "https://hakuba47.co.jp/en/contact/",
-            "https://travel.yahoo.co.jp/kanko/spot-00025342/"
+            "https://goryu47.com/en/",
+            "https://www.sanq-tripal.com/item/ski/gelande/goryu_47.html",
+            "https://goryu47.com/",
+            "https://goryu47.com/animation-map.html",
+            "https://sunouperson.com/resorts/hakuba-goryu-47/",
+            "https://www.orion-tour.co.jp/ski/topics/kanto/specialfeature-kanto/9894/"
           ]
         }
       ]
     },
     {
       "id": "tsugaike",
-      "status": "unverified",
+      "status": "red",
       "url_check": {
         "code": 200,
         "final_url": "https://www.tsugaike.gr.jp/"
@@ -804,61 +762,60 @@
             3,
             4
           ],
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
-          "sources": []
-        },
-        {
-          "field": "peak",
-          "current": [
+          "suggested": [
+            12,
             1,
-            2
+            2,
+            3,
+            4,
+            5
           ],
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
-          "sources": []
+          "severity": "yellow",
+          "note": "2026-2027雪季預計營業期間為2026年12月1日至2027年5月5日，原資料缺少5月。",
+          "sources": [
+            "https://snow.japanvoyage.jp/ja/guides/when-does-japan-ski-season-start-2026-2027-guide-ja",
+            "https://www.tsugaike.gr.jp/archives/19253",
+            "https://locapop.jp/event/shinshu-hakuba-tsugaike-winter-2026/",
+            "https://www.nippon-ski.jp/uploads/2026-10-16_tsugaike_season_open.pdf",
+            "https://www.navitime.co.jp/bus/diagram/timelist?departure=00178442&arrival=00083390&line=00053370",
+            "https://www.highwaybus.com/gp/info/timeTblPrint;jsessionid=9E9EC0E8DBFB4BF1A9E45509BA9359E0?lineGroupNo=8&lineId=248&upDownKbn=1&year=2026&month=01&day=01&fromTime=0&toTime=24",
+            "https://www.tsugaike.gr.jp/",
+            "https://kuri-board.jp/en-snowliner-nagano/"
+          ]
         },
         {
           "field": "access",
           "current": "長野站巴士約 80 分",
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
-          "sources": []
-        },
-        {
-          "field": "accessMin",
-          "current": 80,
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
-          "sources": []
+          "suggested": "長野站巴士約 92 分",
+          "severity": "yellow",
+          "note": "根據Alpico交通巴士時刻表，從長野站東口到栂池高原的特急巴士約需92分鐘。",
+          "sources": [
+            "https://snow.japanvoyage.jp/ja/guides/when-does-japan-ski-season-start-2026-2027-guide-ja",
+            "https://www.tsugaike.gr.jp/archives/19253",
+            "https://locapop.jp/event/shinshu-hakuba-tsugaike-winter-2026/",
+            "https://www.nippon-ski.jp/uploads/2026-10-16_tsugaike_season_open.pdf",
+            "https://www.navitime.co.jp/bus/diagram/timelist?departure=00178442&arrival=00083390&line=00053370",
+            "https://www.highwaybus.com/gp/info/timeTblPrint;jsessionid=9E9EC0E8DBFB4BF1A9E45509BA9359E0?lineGroupNo=8&lineId=248&upDownKbn=1&year=2026&month=01&day=01&fromTime=0&toTime=24",
+            "https://www.tsugaike.gr.jp/",
+            "https://kuri-board.jp/en-snowliner-nagano/"
+          ]
         },
         {
           "field": "name",
           "current": "白馬栂池高原 Tsugaike",
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
-          "sources": []
-        },
-        {
-          "field": "nameJa",
-          "current": "白馬つがいけマウンテンリゾート",
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
-          "sources": []
-        },
-        {
-          "field": "place",
-          "current": "長野・小谷村",
-          "suggested": null,
-          "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
-          "sources": []
+          "suggested": "白馬栂池山岳度假村 HAKUBA TSUGAIKE",
+          "severity": "red",
+          "note": "雪場已於2024年正式更名為「つがいけマウンテンリゾート」（Tsugaike Mountain Resort），官方英文名稱為「HAKUBA TSUGAIKE」。原繁體中文顯示名「白馬栂池高原 Tsugaike」中的「高原」已不符新名稱。",
+          "sources": [
+            "https://snow.japanvoyage.jp/ja/guides/when-does-japan-ski-season-start-2026-2027-guide-ja",
+            "https://www.tsugaike.gr.jp/archives/19253",
+            "https://locapop.jp/event/shinshu-hakuba-tsugaike-winter-2026/",
+            "https://www.nippon-ski.jp/uploads/2026-10-16_tsugaike_season_open.pdf",
+            "https://www.navitime.co.jp/bus/diagram/timelist?departure=00178442&arrival=00083390&line=00053370",
+            "https://www.highwaybus.com/gp/info/timeTblPrint;jsessionid=9E9EC0E8DBFB4BF1A9E45509BA9359E0?lineGroupNo=8&lineId=248&upDownKbn=1&year=2026&month=01&day=01&fromTime=0&toTime=24",
+            "https://www.tsugaike.gr.jp/",
+            "https://kuri-board.jp/en-snowliner-nagano/"
+          ]
         }
       ]
     },
@@ -948,7 +905,7 @@
     },
     {
       "id": "nozawa",
-      "status": "red",
+      "status": "yellow",
       "url_check": {
         "code": 200,
         "final_url": "https://nozawaski.com/"
@@ -964,7 +921,6 @@
             4
           ],
           "suggested": [
-            11,
             12,
             1,
             2,
@@ -972,25 +928,17 @@
             4,
             5
           ],
-          "severity": "red",
-          "note": "2026-2027 雪季預計營業期間為 2026 年 11 月 28 日至 2027 年 5 月 5 日。",
+          "severity": "yellow",
+          "note": "2026-2027雪季原定於11月28日開放，但因積雪不足而延期，因此11月不視為完整營業月份。雪季預計持續至5月5日或6日，故5月應納入營業月份。",
           "sources": [
-            "https://glostravel.com/en/article/nozawa-onsen-ski",
             "https://glostravel.com/ja/article/nozawa-onsen-ski",
-            "https://www.japan-guide.com/e/e6017.html",
-            "https://www.ishii-sports.com/topics/nozawa26_27/"
+            "https://luggagent.com/travel-guide/japan-ski-resorts-snow-festivals-2024",
+            "https://japowguides.com/news/nozawaonsen-open-2627-en",
+            "https://www.famiski.jp/gelande_guide/nozawa-onsen/",
+            "https://japan-skiguide.com/guide/htm/r0028ens.htm",
+            "https://www.ishii-sports.com/topics/nozawa26_27/",
+            "https://art-pi.com/nozawa-onsen-ski-open-enki/"
           ]
-        },
-        {
-          "field": "peak",
-          "current": [
-            1,
-            2
-          ],
-          "suggested": null,
-          "severity": "unverified",
-          "note": "未找到官方資料明確指出通常雪況最佳月份。",
-          "sources": []
         }
       ]
     },
