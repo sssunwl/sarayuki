@@ -1,91 +1,91 @@
 {
-  "generated": "2026-12-01T18:55:16.024203+09:00",
+  "generated": "2026-12-03T01:46:26.732255+09:00",
   "source": "気象庁 アメダス（観測値をそのまま掲載）",
   "stations": {
     "16217": {
       "name": "倶知安",
       "alt": 176,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 2.3
+      "temp": 0.9
     },
     "16286": {
       "name": "喜茂別",
       "alt": 264,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 1.2
+      "temp": -1.6
     },
     "16091": {
       "name": "小樽",
       "alt": 25,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 3.4
+      "temp": 2.2
     },
     "14163": {
       "name": "札幌",
       "alt": 17,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 3.4
+      "temp": 2.6
     },
     "12626": {
       "name": "富良野",
       "alt": 174,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 0.0
+      "temp": 0.3
     },
     "12691": {
       "name": "幾寅",
       "alt": 350,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": -0.5
+      "temp": -1.2
     },
     "33226": {
       "name": "岩手松尾",
       "alt": 275,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 7.1
+      "temp": 0.4
     },
     "35426": {
       "name": "山形",
       "alt": 153,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 10.4
+      "temp": 2.2
     },
     "31482": {
       "name": "酸ケ湯",
       "alt": 890,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": -0.7
+      "temp": 1.9
     },
     "48141": {
       "name": "白馬",
       "alt": 703,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 9.4
+      "temp": 0.2
     },
     "48097": {
       "name": "小谷",
       "alt": 550,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
       "temp": null
@@ -93,50 +93,50 @@
     "48031": {
       "name": "野沢温泉",
       "alt": 576,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 6.1
+      "temp": 3.9
     },
     "42121": {
       "name": "草津",
       "alt": 1223,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 6.7
+      "temp": 2.9
     },
     "48066": {
       "name": "飯山",
       "alt": 313,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 11.3
+      "temp": 2.5
     },
     "48331": {
       "name": "軽井沢",
       "alt": 999,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 8.4
+      "temp": 1.2
     },
     "54816": {
       "name": "関山",
       "alt": 350,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 12.4
+      "temp": 9.0
     },
     "54841": {
       "name": "湯沢",
       "alt": 340,
-      "observedAt": "2026-12-01T18:40:00+09:00",
+      "observedAt": "2026-12-03T01:30:00+09:00",
       "snow": null,
       "snow24h": null,
-      "temp": 11.4
+      "temp": 5.5
     }
   },
   "headline": {
