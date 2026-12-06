@@ -1,28 +1,28 @@
 {
-  "generated": "2026-12-05T20:28:41+09:00",
+  "generated": "2026-12-06T20:20:42+09:00",
   "checked": [
-    "appi",
-    "zao",
-    "hakkoda",
-    "happo",
-    "niseko",
-    "rusutsu"
+    "hakuba47",
+    "tsugaike",
+    "cortina",
+    "nozawa",
+    "kiroro",
+    "teine"
   ],
   "last_checked": {
     "niseko": "2026-12-05T20:28:41+09:00",
     "rusutsu": "2026-12-05T20:28:41+09:00",
-    "kiroro": "2026-12-03T10:33:04+09:00",
-    "teine": "2026-12-03T10:33:04+09:00",
+    "kiroro": "2026-12-06T20:20:42+09:00",
+    "teine": "2026-12-06T20:20:42+09:00",
     "furano": "2026-12-04T12:52:05+09:00",
     "tomamu": "2026-12-04T12:52:05+09:00",
     "appi": "2026-12-05T20:28:41+09:00",
     "zao": "2026-12-05T20:28:41+09:00",
     "hakkoda": "2026-12-05T20:28:41+09:00",
     "happo": "2026-12-05T20:28:41+09:00",
-    "hakuba47": "2026-12-02T05:21:55+09:00",
-    "tsugaike": "2026-12-02T05:21:55+09:00",
-    "cortina": "2026-12-02T05:21:55+09:00",
-    "nozawa": "2026-12-02T05:21:55+09:00",
+    "hakuba47": "2026-12-06T20:20:42+09:00",
+    "tsugaike": "2026-12-06T20:20:42+09:00",
+    "cortina": "2026-12-06T20:20:42+09:00",
+    "nozawa": "2026-12-06T20:20:42+09:00",
     "shiga": "2026-12-03T10:33:04+09:00",
     "madarao": "2026-12-03T10:33:04+09:00",
     "karuizawa": "2026-12-03T10:33:04+09:00",
@@ -186,21 +186,12 @@
     },
     {
       "id": "kiroro",
-      "status": "red",
+      "status": "unverified",
       "url_check": {
-        "code": null,
-        "final_url": "https://www.kiroro.co.jp/",
-        "error": "<urlopen error timed out>"
+        "code": 200,
+        "final_url": "https://www.kiroro.co.jp/"
       },
       "findings": [
-        {
-          "field": "url",
-          "current": "https://www.kiroro.co.jp/",
-          "suggested": null,
-          "severity": "red",
-          "note": "<urlopen error timed out>",
-          "sources": []
-        },
         {
           "field": "months",
           "current": [
@@ -270,21 +261,12 @@
     },
     {
       "id": "teine",
-      "status": "red",
+      "status": "unverified",
       "url_check": {
-        "code": null,
-        "final_url": "https://www.sapporo-teine.com/",
-        "error": "<urlopen error timed out>"
+        "code": 200,
+        "final_url": "https://www.sapporo-teine.com/"
       },
       "findings": [
-        {
-          "field": "url",
-          "current": "https://www.sapporo-teine.com/",
-          "suggested": null,
-          "severity": "red",
-          "note": "<urlopen error timed out>",
-          "sources": []
-        },
         {
           "field": "months",
           "current": [
@@ -812,7 +794,7 @@
     },
     {
       "id": "hakuba47",
-      "status": "red",
+      "status": "unverified",
       "url_check": {
         "code": 200,
         "final_url": "https://hakuba47.co.jp/ja/"
@@ -827,52 +809,67 @@
             3,
             4
           ],
-          "suggested": [
-            11,
-            12,
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "peak",
+          "current": [
             1,
-            2,
-            3,
-            4,
-            5
+            2
           ],
-          "severity": "red",
-          "note": "2026-2027雪季預計從11月下旬開放至隔年5月上旬。",
-          "sources": [
-            "https://japowguides.com/news/goryu-opening-day-2627-en",
-            "https://japanskiexperience.com/blog/hakuba-ski-resort-opening-dates/",
-            "https://www.hakubaland.com/ja/guides/hakuba-ski-season-dates/",
-            "https://goryu47.com/en/",
-            "https://www.sanq-tripal.com/item/ski/gelande/goryu_47.html",
-            "https://goryu47.com/",
-            "https://goryu47.com/animation-map.html",
-            "https://sunouperson.com/resorts/hakuba-goryu-47/",
-            "https://www.orion-tour.co.jp/ski/topics/kanto/specialfeature-kanto/9894/"
-          ]
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "access",
+          "current": "長野站巴士約 60 分",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "accessMin",
+          "current": 60,
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "name",
+          "current": "白馬 47 & 五竜",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
         },
         {
           "field": "nameJa",
           "current": "Hakuba47・白馬五竜",
-          "suggested": "エイブル白馬五竜＆Hakuba47",
-          "severity": "red",
-          "note": "官方網站及多數資料使用「エイブル白馬五竜＆Hakuba47」作為聯合名稱。",
-          "sources": [
-            "https://japowguides.com/news/goryu-opening-day-2627-en",
-            "https://japanskiexperience.com/blog/hakuba-ski-resort-opening-dates/",
-            "https://www.hakubaland.com/ja/guides/hakuba-ski-season-dates/",
-            "https://goryu47.com/en/",
-            "https://www.sanq-tripal.com/item/ski/gelande/goryu_47.html",
-            "https://goryu47.com/",
-            "https://goryu47.com/animation-map.html",
-            "https://sunouperson.com/resorts/hakuba-goryu-47/",
-            "https://www.orion-tour.co.jp/ski/topics/kanto/specialfeature-kanto/9894/"
-          ]
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "place",
+          "current": "長野・白馬村",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
         }
       ]
     },
     {
       "id": "tsugaike",
-      "status": "red",
+      "status": "unverified",
       "url_check": {
         "code": 200,
         "final_url": "https://www.tsugaike.gr.jp/"
@@ -887,60 +884,61 @@
             3,
             4
           ],
-          "suggested": [
-            12,
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "peak",
+          "current": [
             1,
-            2,
-            3,
-            4,
-            5
+            2
           ],
-          "severity": "yellow",
-          "note": "2026-2027雪季預計營業期間為2026年12月1日至2027年5月5日，原資料缺少5月。",
-          "sources": [
-            "https://snow.japanvoyage.jp/ja/guides/when-does-japan-ski-season-start-2026-2027-guide-ja",
-            "https://www.tsugaike.gr.jp/archives/19253",
-            "https://locapop.jp/event/shinshu-hakuba-tsugaike-winter-2026/",
-            "https://www.nippon-ski.jp/uploads/2026-10-16_tsugaike_season_open.pdf",
-            "https://www.navitime.co.jp/bus/diagram/timelist?departure=00178442&arrival=00083390&line=00053370",
-            "https://www.highwaybus.com/gp/info/timeTblPrint;jsessionid=9E9EC0E8DBFB4BF1A9E45509BA9359E0?lineGroupNo=8&lineId=248&upDownKbn=1&year=2026&month=01&day=01&fromTime=0&toTime=24",
-            "https://www.tsugaike.gr.jp/",
-            "https://kuri-board.jp/en-snowliner-nagano/"
-          ]
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
         },
         {
           "field": "access",
           "current": "長野站巴士約 80 分",
-          "suggested": "長野站巴士約 92 分",
-          "severity": "yellow",
-          "note": "根據Alpico交通巴士時刻表，從長野站東口到栂池高原的特急巴士約需92分鐘。",
-          "sources": [
-            "https://snow.japanvoyage.jp/ja/guides/when-does-japan-ski-season-start-2026-2027-guide-ja",
-            "https://www.tsugaike.gr.jp/archives/19253",
-            "https://locapop.jp/event/shinshu-hakuba-tsugaike-winter-2026/",
-            "https://www.nippon-ski.jp/uploads/2026-10-16_tsugaike_season_open.pdf",
-            "https://www.navitime.co.jp/bus/diagram/timelist?departure=00178442&arrival=00083390&line=00053370",
-            "https://www.highwaybus.com/gp/info/timeTblPrint;jsessionid=9E9EC0E8DBFB4BF1A9E45509BA9359E0?lineGroupNo=8&lineId=248&upDownKbn=1&year=2026&month=01&day=01&fromTime=0&toTime=24",
-            "https://www.tsugaike.gr.jp/",
-            "https://kuri-board.jp/en-snowliner-nagano/"
-          ]
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "accessMin",
+          "current": 80,
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
         },
         {
           "field": "name",
           "current": "白馬栂池高原 Tsugaike",
-          "suggested": "白馬栂池山岳度假村 HAKUBA TSUGAIKE",
-          "severity": "red",
-          "note": "雪場已於2024年正式更名為「つがいけマウンテンリゾート」（Tsugaike Mountain Resort），官方英文名稱為「HAKUBA TSUGAIKE」。原繁體中文顯示名「白馬栂池高原 Tsugaike」中的「高原」已不符新名稱。",
-          "sources": [
-            "https://snow.japanvoyage.jp/ja/guides/when-does-japan-ski-season-start-2026-2027-guide-ja",
-            "https://www.tsugaike.gr.jp/archives/19253",
-            "https://locapop.jp/event/shinshu-hakuba-tsugaike-winter-2026/",
-            "https://www.nippon-ski.jp/uploads/2026-10-16_tsugaike_season_open.pdf",
-            "https://www.navitime.co.jp/bus/diagram/timelist?departure=00178442&arrival=00083390&line=00053370",
-            "https://www.highwaybus.com/gp/info/timeTblPrint;jsessionid=9E9EC0E8DBFB4BF1A9E45509BA9359E0?lineGroupNo=8&lineId=248&upDownKbn=1&year=2026&month=01&day=01&fromTime=0&toTime=24",
-            "https://www.tsugaike.gr.jp/",
-            "https://kuri-board.jp/en-snowliner-nagano/"
-          ]
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "nameJa",
+          "current": "白馬つがいけマウンテンリゾート",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "place",
+          "current": "長野・小谷村",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
         }
       ]
     },
@@ -972,7 +970,7 @@
           ],
           "suggested": null,
           "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
           "sources": []
         },
         {
@@ -983,7 +981,7 @@
           ],
           "suggested": null,
           "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
           "sources": []
         },
         {
@@ -991,7 +989,7 @@
           "current": "長野站巴士約 90 分",
           "suggested": null,
           "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
           "sources": []
         },
         {
@@ -999,7 +997,7 @@
           "current": 90,
           "suggested": null,
           "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
           "sources": []
         },
         {
@@ -1007,7 +1005,7 @@
           "current": "白馬 Cortina",
           "suggested": null,
           "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
           "sources": []
         },
         {
@@ -1015,7 +1013,7 @@
           "current": "白馬コルチナ",
           "suggested": null,
           "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
           "sources": []
         },
         {
@@ -1023,14 +1021,14 @@
           "current": "長野・小谷村",
           "suggested": null,
           "severity": "unverified",
-          "note": "Gemini 回應沒有可用的 groundingMetadata，未採用建議值",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
           "sources": []
         }
       ]
     },
     {
       "id": "nozawa",
-      "status": "yellow",
+      "status": "unverified",
       "url_check": {
         "code": 200,
         "final_url": "https://nozawaski.com/"
@@ -1045,25 +1043,61 @@
             3,
             4
           ],
-          "suggested": [
-            12,
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "peak",
+          "current": [
             1,
-            2,
-            3,
-            4,
-            5
+            2
           ],
-          "severity": "yellow",
-          "note": "2026-2027雪季原定於11月28日開放，但因積雪不足而延期，因此11月不視為完整營業月份。雪季預計持續至5月5日或6日，故5月應納入營業月份。",
-          "sources": [
-            "https://glostravel.com/ja/article/nozawa-onsen-ski",
-            "https://luggagent.com/travel-guide/japan-ski-resorts-snow-festivals-2024",
-            "https://japowguides.com/news/nozawaonsen-open-2627-en",
-            "https://www.famiski.jp/gelande_guide/nozawa-onsen/",
-            "https://japan-skiguide.com/guide/htm/r0028ens.htm",
-            "https://www.ishii-sports.com/topics/nozawa26_27/",
-            "https://art-pi.com/nozawa-onsen-ski-open-enki/"
-          ]
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "access",
+          "current": "飯山站巴士約 25 分（東京→飯山 北陸新幹線約 1 小時 45 分）",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "accessMin",
+          "current": 25,
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "name",
+          "current": "野澤溫泉 Nozawa Onsen",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "nameJa",
+          "current": "野沢温泉スキー場",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
+        },
+        {
+          "field": "place",
+          "current": "長野・野沢温泉村",
+          "suggested": null,
+          "severity": "unverified",
+          "note": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
+          "sources": []
         }
       ]
     },
