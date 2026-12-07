@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-06T20:20:42+09:00",
+  "generated": "2026-12-07T21:37:25+09:00",
   "checked": [
-    "hakuba47",
-    "tsugaike",
-    "cortina",
-    "nozawa",
-    "kiroro",
-    "teine"
+    "shiga",
+    "madarao",
+    "karuizawa",
+    "akakura",
+    "furano",
+    "tomamu"
   ],
   "last_checked": {
     "niseko": "2026-12-05T20:28:41+09:00",
     "rusutsu": "2026-12-05T20:28:41+09:00",
     "kiroro": "2026-12-06T20:20:42+09:00",
     "teine": "2026-12-06T20:20:42+09:00",
-    "furano": "2026-12-04T12:52:05+09:00",
-    "tomamu": "2026-12-04T12:52:05+09:00",
+    "furano": "2026-12-07T21:37:25+09:00",
+    "tomamu": "2026-12-07T21:37:25+09:00",
     "appi": "2026-12-05T20:28:41+09:00",
     "zao": "2026-12-05T20:28:41+09:00",
     "hakkoda": "2026-12-05T20:28:41+09:00",
@@ -23,10 +23,10 @@
     "tsugaike": "2026-12-06T20:20:42+09:00",
     "cortina": "2026-12-06T20:20:42+09:00",
     "nozawa": "2026-12-06T20:20:42+09:00",
-    "shiga": "2026-12-03T10:33:04+09:00",
-    "madarao": "2026-12-03T10:33:04+09:00",
-    "karuizawa": "2026-12-03T10:33:04+09:00",
-    "akakura": "2026-12-03T10:33:04+09:00",
+    "shiga": "2026-12-07T21:37:25+09:00",
+    "madarao": "2026-12-07T21:37:25+09:00",
+    "karuizawa": "2026-12-07T21:37:25+09:00",
+    "akakura": "2026-12-07T21:37:25+09:00",
     "arai": "2026-12-04T12:52:05+09:00",
     "gala": "2026-12-04T12:52:05+09:00",
     "naeba": "2026-12-04T12:52:05+09:00",
@@ -1103,21 +1103,12 @@
     },
     {
       "id": "shiga",
-      "status": "red",
+      "status": "unverified",
       "url_check": {
-        "code": null,
-        "final_url": "https://www.shigakogen-ski.or.jp/",
-        "error": "<urlopen error timed out>"
+        "code": 200,
+        "final_url": "https://www.shigakogen-ski.or.jp/"
       },
       "findings": [
-        {
-          "field": "url",
-          "current": "https://www.shigakogen-ski.or.jp/",
-          "suggested": null,
-          "severity": "red",
-          "note": "<urlopen error timed out>",
-          "sources": []
-        },
         {
           "field": "months",
           "current": [
@@ -1187,21 +1178,12 @@
     },
     {
       "id": "madarao",
-      "status": "red",
+      "status": "unverified",
       "url_check": {
-        "code": null,
-        "final_url": "https://www.madarao.jp/",
-        "error": "<urlopen error timed out>"
+        "code": 200,
+        "final_url": "https://www.madarao.jp/"
       },
       "findings": [
-        {
-          "field": "url",
-          "current": "https://www.madarao.jp/",
-          "suggested": null,
-          "severity": "red",
-          "note": "<urlopen error timed out>",
-          "sources": []
-        },
         {
           "field": "months",
           "current": [
