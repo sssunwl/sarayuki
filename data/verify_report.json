@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-27T18:46:43+09:00",
+  "generated": "2026-12-28T19:48:42+09:00",
   "checked": [
-    "shiga",
-    "madarao",
-    "karuizawa",
-    "akakura",
-    "kiroro",
-    "teine"
+    "arai",
+    "gala",
+    "naeba",
+    "kagura",
+    "furano",
+    "tomamu"
   ],
   "last_checked": {
     "niseko": "2026-12-26T18:23:19+09:00",
     "rusutsu": "2026-12-26T18:23:19+09:00",
     "kiroro": "2026-12-27T18:46:43+09:00",
     "teine": "2026-12-27T18:46:43+09:00",
-    "furano": "2026-12-25T18:51:06+09:00",
-    "tomamu": "2026-12-25T18:51:06+09:00",
+    "furano": "2026-12-28T19:48:42+09:00",
+    "tomamu": "2026-12-28T19:48:42+09:00",
     "appi": "2026-12-25T18:51:06+09:00",
     "zao": "2026-12-25T18:51:06+09:00",
     "hakkoda": "2026-12-25T18:51:06+09:00",
@@ -27,10 +27,10 @@
     "madarao": "2026-12-27T18:46:43+09:00",
     "karuizawa": "2026-12-27T18:46:43+09:00",
     "akakura": "2026-12-27T18:46:43+09:00",
-    "arai": "2026-12-24T18:47:46+09:00",
-    "gala": "2026-12-24T18:47:46+09:00",
-    "naeba": "2026-12-24T18:47:46+09:00",
-    "kagura": "2026-12-24T18:47:46+09:00"
+    "arai": "2026-12-28T19:48:42+09:00",
+    "gala": "2026-12-28T19:48:42+09:00",
+    "naeba": "2026-12-28T19:48:42+09:00",
+    "kagura": "2026-12-28T19:48:42+09:00"
   },
   "results": [
     {
@@ -1503,12 +1503,21 @@
     },
     {
       "id": "gala",
-      "status": "unverified",
+      "status": "red",
       "url_check": {
-        "code": 200,
-        "final_url": "https://gala.co.jp/"
+        "code": null,
+        "final_url": "https://gala.co.jp/",
+        "error": "<urlopen error timed out>"
       },
       "findings": [
+        {
+          "field": "url",
+          "current": "https://gala.co.jp/",
+          "suggested": null,
+          "severity": "red",
+          "note": "<urlopen error timed out>",
+          "sources": []
+        },
         {
           "field": "months",
           "current": [
